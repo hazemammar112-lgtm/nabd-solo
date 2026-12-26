@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/Category/StepProgressBar.dart';
+import 'package:nabd_plus/screens/Home_Screen.dart';
 import '../Category/PrimaryButton.dart';
 
 class ReviewPassport extends StatelessWidget {
@@ -22,7 +23,10 @@ class ReviewPassport extends StatelessWidget {
                       const SizedBox(height: 12),
                       const Text(
                         'Check your passport',
-                        style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+                        style: TextStyle(
+                          fontSize: 22,
+                          fontWeight: FontWeight.bold,
+                        ),
                       ),
                       const SizedBox(height: 12),
                       Container(
@@ -34,9 +38,18 @@ class ReviewPassport extends StatelessWidget {
                         child: const Column(
                           children: [
                             _ReviewRow(label: 'Blood group', value: 'A+'),
-                            _ReviewRow(label: 'Allergies', value: 'Penicillin, Peanuts'),
-                            _ReviewRow(label: 'Chronic illnesses', value: 'Asthma'),
-                            _ReviewRow(label: 'Prescriptions', value: 'Salbutamol inhaler'),
+                            _ReviewRow(
+                              label: 'Allergies',
+                              value: 'Penicillin, Peanuts',
+                            ),
+                            _ReviewRow(
+                              label: 'Chronic illnesses',
+                              value: 'Asthma',
+                            ),
+                            _ReviewRow(
+                              label: 'Prescriptions',
+                              value: 'Salbutamol inhaler',
+                            ),
                             _ReviewRow(
                               label: 'Emergency contacts',
                               value: 'Omar Hassan, Mona Ali',
@@ -55,7 +68,10 @@ class ReviewPassport extends StatelessWidget {
                         child: Row(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Icon(Icons.shield_outlined, color: Colors.green.shade700),
+                            Icon(
+                              Icons.shield_outlined,
+                              color: Colors.green.shade700,
+                            ),
                             const SizedBox(width: 10),
                             Expanded(
                               child: Text(
@@ -76,7 +92,10 @@ class ReviewPassport extends StatelessWidget {
               PrimaryButton(
                 text: 'Finish and get my QR',
                 onPressed: () {
-                
+                  Navigator.pushReplacement(
+                    context,
+                    MaterialPageRoute(builder: (context) => const HomeScreen()),
+                  );
                 },
               ),
               TextButton(
