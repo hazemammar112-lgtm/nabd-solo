@@ -1,13 +1,14 @@
 
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class PrimaryButton extends StatelessWidget {
   const PrimaryButton({
     super.key,
     required this.text,
     required this.onPressed,
-     this.color = const Color(0xffC8102E),
-    this.textColor = Colors.white,
+     this.color = AppColors.red,
+    this.textColor = AppColors.white,
   });
 
   final String text;

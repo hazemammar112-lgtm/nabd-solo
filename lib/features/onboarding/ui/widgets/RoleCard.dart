@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class RoleCard extends StatelessWidget {
   const RoleCard({
@@ -23,12 +24,12 @@ class RoleCard extends StatelessWidget {
       child: Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(
-          color: isSelected ? const Color(0xffFDE8EB) : Colors.white,
+          color: isSelected ? AppColors.pinkSoft : AppColors.white,
           borderRadius: BorderRadius.circular(12),
           border: Border.all(
             color: isSelected
-                ? const Color(0xffC8102E)
-                : const Color(0xffE3E8EF),
+                ? AppColors.red
+                : AppColors.border,
             width: isSelected ? 1.5 : 1,
           ),
         ),
@@ -39,11 +40,11 @@ class RoleCard extends StatelessWidget {
               width: 40,
               decoration: BoxDecoration(
                 color: isSelected
-                    ? const Color(0xffC8102E)
-                    : const Color(0xff12233F),
+                    ? AppColors.red
+                    : AppColors.navy,
                 borderRadius: BorderRadius.circular(10),
               ),
-              child: Icon(icon, color: Colors.white, size: 20),
+              child: Icon(icon, color: AppColors.white, size: 20),
             ),
             const SizedBox(width: 12),
             Expanded(
@@ -53,7 +54,7 @@ class RoleCard extends StatelessWidget {
                   Text(
                     title,
                     style: const TextStyle(
-                      color: Color(0xff12233F),
+                      color: AppColors.navy,
                       fontSize: 14,
                       fontWeight: FontWeight.w700,
                     ),
@@ -62,7 +63,7 @@ class RoleCard extends StatelessWidget {
                   Text(
                     description,
                     style: const TextStyle(
-                      color: Color(0xff5B6778),
+                      color: AppColors.textGrey,
                       fontSize: 12,
                     ),
                   ),
@@ -75,15 +76,15 @@ class RoleCard extends StatelessWidget {
               width: 22,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: isSelected ? const Color(0xffC8102E) : Colors.white,
+                color: isSelected ? AppColors.red : AppColors.white,
                 border: Border.all(
                   color: isSelected
-                      ? const Color(0xffC8102E)
-                      : const Color(0xffC5D0E0),
+                      ? AppColors.red
+                      : AppColors.lightGrey,
                 ),
               ),
               child: isSelected
-                  ? const Icon(Icons.check, color: Colors.white, size: 14)
+                  ? const Icon(Icons.check, color: AppColors.white, size: 14)
                   : null,
             ),
           ],

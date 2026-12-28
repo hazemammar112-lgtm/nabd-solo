@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class AppTextField extends StatelessWidget {
   const AppTextField({
@@ -24,7 +25,7 @@ class AppTextField extends StatelessWidget {
         Text(
           label,
           style: const TextStyle(
-            color: Color(0xff344256),
+            color: AppColors.textDark,
             fontSize: 12,
             fontWeight: FontWeight.w600,
           ),
@@ -35,23 +36,23 @@ class AppTextField extends StatelessWidget {
           keyboardType: keyboardType,
           obscureText: obscureText,
           style: const TextStyle(
-            color: Color(0xff12233F),
+            color: AppColors.navy,
             fontSize: 14,
           ),
           decoration: InputDecoration(
             hintText: hint,
-            hintStyle: const TextStyle(color: Color(0xff8A94A6), fontSize: 14),
+            hintStyle: const TextStyle(color: AppColors.hintGrey, fontSize: 14),
             filled: true,
-            fillColor: Colors.white,
+            fillColor: AppColors.white,
             contentPadding:
                 const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: const BorderSide(color: Color(0xffE3E8EF)),
+              borderSide: const BorderSide(color: AppColors.border),
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: const BorderSide(color: Color(0xffC8102E)),
+              borderSide: const BorderSide(color: AppColors.red),
             ),
           ),
         ),

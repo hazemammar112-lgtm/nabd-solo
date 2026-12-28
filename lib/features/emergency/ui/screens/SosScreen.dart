@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/features/emergency/ui/widgets/AlertRow.dart';
 import 'package:nabd_plus/core/widgets/DarkAppBar.dart';
 import 'package:nabd_plus/features/emergency/ui/screens/LocationOffScreen.dart';
@@ -9,11 +10,11 @@ class SosScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xffFDECEF),
+      backgroundColor: AppColors.pink,
       appBar: DarkAppBar(
         title: 'Emergency SOS',
-        backgroundColor: Color(0xffFDECEF),
-        foregroundColor: Color(0xff12233F),
+        backgroundColor: AppColors.pink,
+        foregroundColor: AppColors.navy,
       ),
       body: SafeArea(
         child: Padding(
@@ -25,7 +26,7 @@ class SosScreen extends StatelessWidget {
                 'Press and hold for 3 seconds. Your live location and identity token go to nearby responders and hospitals.',
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  color: Color(0xff344256),
+                  color: AppColors.textDark,
                   fontSize: 12,
                   height: 1.4,
                 ),
@@ -46,7 +47,7 @@ class SosScreen extends StatelessWidget {
                     width: 230,
                     decoration: const BoxDecoration(
                       shape: BoxShape.circle,
-                      color: Color(0xffF9D3D9),
+                      color: AppColors.pinkMedium,
                     ),
                     child: Center(
                       child: Container(
@@ -54,7 +55,7 @@ class SosScreen extends StatelessWidget {
                         width: 180,
                         decoration: const BoxDecoration(
                           shape: BoxShape.circle,
-                          color: Color(0xffEFA3AE),
+                          color: AppColors.pinkDark,
                         ),
                         child: Center(
                           child: Container(
@@ -62,7 +63,7 @@ class SosScreen extends StatelessWidget {
                             width: 130,
                             decoration: const BoxDecoration(
                               shape: BoxShape.circle,
-                              color: Color(0xffC8102E),
+                              color: AppColors.red,
                             ),
                             child: const Column(
                               mainAxisAlignment: MainAxisAlignment.center,
@@ -70,7 +71,7 @@ class SosScreen extends StatelessWidget {
                                 Text(
                                   'SOS',
                                   style: TextStyle(
-                                    color: Colors.white,
+                                    color: AppColors.white,
                                     fontSize: 32,
                                     fontWeight: FontWeight.w800,
                                   ),
@@ -78,7 +79,7 @@ class SosScreen extends StatelessWidget {
                                 Text(
                                   'Hold to send',
                                   style: TextStyle(
-                                    color: Colors.white,
+                                    color: AppColors.white,
                                     fontSize: 11,
                                   ),
                                 ),
@@ -97,7 +98,7 @@ class SosScreen extends StatelessWidget {
                 width: double.infinity,
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
-                  color: Colors.white,
+                  color: AppColors.white,
                   borderRadius: BorderRadius.circular(14),
                 ),
                 child: Row(
@@ -106,13 +107,13 @@ class SosScreen extends StatelessWidget {
                       height: 36,
                       width: 36,
                       decoration: BoxDecoration(
-                        color: const Color(0xffE4F5F2),
+                        color: AppColors.tealLight,
                         borderRadius: BorderRadius.circular(10),
                       ),
                       child: const Icon(
                         Icons.location_on_outlined,
                         size: 20,
-                        color: Color(0xff075E52),
+                        color: AppColors.darkGreen,
                       ),
                     ),
                     const SizedBox(width: 10),
@@ -123,7 +124,7 @@ class SosScreen extends StatelessWidget {
                           Text(
                             'Live GPS locked',
                             style: TextStyle(
-                              color: Color(0xff0F6B4A),
+                              color: AppColors.greenDark,
                               fontSize: 10,
                               fontWeight: FontWeight.w700,
                             ),
@@ -131,7 +132,7 @@ class SosScreen extends StatelessWidget {
                           Text(
                             'El-Gomhoria St., Mansoura',
                             style: TextStyle(
-                              color: Color(0xff12233F),
+                              color: AppColors.navy,
                               fontSize: 13,
                               fontWeight: FontWeight.w700,
                             ),
@@ -139,7 +140,7 @@ class SosScreen extends StatelessWidget {
                           Text(
                             'Accuracy 8 m · updated just now',
                             style: TextStyle(
-                              color: Color(0xff5B6778),
+                              color: AppColors.textGrey,
                               fontSize: 10,
                             ),
                           ),
@@ -154,7 +155,7 @@ class SosScreen extends StatelessWidget {
                 width: double.infinity,
                 padding: const EdgeInsets.all(14),
                 decoration: BoxDecoration(
-                  color: Colors.white,
+                  color: AppColors.white,
                   borderRadius: BorderRadius.circular(14),
                 ),
                 child: const Column(
@@ -163,7 +164,7 @@ class SosScreen extends StatelessWidget {
                     Text(
                       'WILL BE ALERTED',
                       style: TextStyle(
-                        color: Color(0xff5B6778),
+                        color: AppColors.textGrey,
                         fontSize: 10,
                         letterSpacing: 0.6,
                         fontWeight: FontWeight(700),
@@ -190,8 +191,8 @@ class SosScreen extends StatelessWidget {
                 child: OutlinedButton(
                   onPressed: () {},
                   style: OutlinedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    side: const BorderSide(color: Color(0xffE3E8EF)),
+                    backgroundColor: AppColors.white,
+                    side: const BorderSide(color: AppColors.border),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(10),
                     ),
@@ -199,7 +200,7 @@ class SosScreen extends StatelessWidget {
                   child: const Text(
                     'Report for someone else',
                     style: TextStyle(
-                      color: Color(0xff12233F),
+                      color: AppColors.navy,
                       fontSize: 13,
                       fontWeight: FontWeight.w600,
                     ),
@@ -211,7 +212,7 @@ class SosScreen extends StatelessWidget {
                 'Nabd+ does not contact official emergency services. If you can, call your local emergency number as well.',
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  color: Color(0xff5B6778),
+                  color: AppColors.textGrey,
                   fontSize: 10,
                   height: 1.4,
                 ),

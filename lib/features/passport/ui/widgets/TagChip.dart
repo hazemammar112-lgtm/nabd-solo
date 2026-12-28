@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class TagChip extends StatelessWidget {
   const TagChip({
@@ -15,9 +16,9 @@ class TagChip extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.white,
         borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: const Color(0xffE3E8EF)),
+        border: Border.all(color: AppColors.border),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -25,7 +26,7 @@ class TagChip extends StatelessWidget {
           Text(
             label,
             style: const TextStyle(
-              color: Color(0xff12233F),
+              color: AppColors.navy,
               fontSize: 16,
               fontWeight: FontWeight.w500,
             ),
@@ -36,7 +37,7 @@ class TagChip extends StatelessWidget {
             child: const Icon(
               Icons.close,
               size: 18,
-              color: Color(0xff5B6778),
+              color: AppColors.textGrey,
             ),
           ),
         ],

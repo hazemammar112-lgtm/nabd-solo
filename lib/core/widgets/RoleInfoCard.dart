@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class RoleInfoCard extends StatelessWidget {
   const RoleInfoCard({
@@ -17,9 +18,9 @@ class RoleInfoCard extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.white,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: const Color(0xffE3E8EF)),
+        border: Border.all(color: AppColors.border),
       ),
       child: Row(
         children: [
@@ -30,7 +31,7 @@ class RoleInfoCard extends StatelessWidget {
                 Text(
                   label,
                   style: const TextStyle(
-                    color: Color(0xff5B6778),
+                    color: AppColors.textGrey,
                     fontSize: 11,
                   ),
                 ),
@@ -38,7 +39,7 @@ class RoleInfoCard extends StatelessWidget {
                 Text(
                   role,
                   style: const TextStyle(
-                    color: Color(0xff12233F),
+                    color: AppColors.navy,
                     fontSize: 14,
                     fontWeight: FontWeight.w700,
                   ),
@@ -51,7 +52,7 @@ class RoleInfoCard extends StatelessWidget {
             child: const Text(
               'Change',
               style: TextStyle(
-                color: Color(0xffC8102E),
+                color: AppColors.red,
                 fontSize: 13,
                 fontWeight: FontWeight.w700,
               ),

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/DarkAppBar.dart';
 import 'package:nabd_plus/core/widgets/PrimaryButton.dart';
 
@@ -8,7 +9,7 @@ class QrExpiredScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff12233F),
+      backgroundColor: AppColors.navy,
       appBar: DarkAppBar(title: 'Emergency QR'),
       body: SafeArea(
         child: Column(
@@ -22,18 +23,18 @@ class QrExpiredScreen extends StatelessWidget {
                     children: [
                       CircleAvatar(
                         radius: 36,
-                        backgroundColor: Color(0xffFDECEF),
+                        backgroundColor: AppColors.pink,
                         child: Icon(
                           Icons.access_time,
                           size: 32,
-                          color: Color(0xffC8102E),
+                          color: AppColors.red,
                         ),
                       ),
                       SizedBox(height: 20),
                       Text(
                         'This code has expired',
                         style: TextStyle(
-                          color: Colors.white,
+                          color: AppColors.white,
                           fontSize: 18,
                           fontWeight: FontWeight.w700,
                         ),
@@ -43,7 +44,7 @@ class QrExpiredScreen extends StatelessWidget {
                         'For your safety, the emergency QR only works for a few minutes. Make a new one and it is ready at once.',
                         textAlign: TextAlign.center,
                         style: TextStyle(
-                          color: Color(0xffC5D0E0),
+                          color: AppColors.lightGrey,
                           fontSize: 12,
                           height: 1.4,
                         ),

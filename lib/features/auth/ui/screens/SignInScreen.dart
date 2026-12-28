@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/AccountLinkText.dart';
 import 'package:nabd_plus/core/widgets/AppTextfield.dart';
 import 'package:nabd_plus/core/widgets/NabdLogo.dart';
@@ -13,13 +14,13 @@ class SignInScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xffF5F7FA),
+      backgroundColor: AppColors.background,
       body: Column(
         children: [
           Container(
             width: double.infinity,
             decoration: const BoxDecoration(
-              color: Color(0xff12233F),
+              color: AppColors.navy,
               borderRadius: BorderRadius.only(
                 bottomLeft: Radius.circular(24),
                 bottomRight: Radius.circular(24),
@@ -37,7 +38,7 @@ class SignInScreen extends StatelessWidget {
                     Text(
                       'Every second counts.',
                       style: TextStyle(
-                        color: Colors.white,
+                        color: AppColors.white,
                         fontSize: 28,
                         fontWeight: FontWeight.w800,
                       ),
@@ -46,7 +47,7 @@ class SignInScreen extends StatelessWidget {
                     Text(
                       'Your medical identity, ready when someone needs it.',
                       style: TextStyle(
-                        color: Color(0xffC5D0E0),
+                        color: AppColors.lightGrey,
                         fontSize: 14,
                         height: 1.4,
                       ),
@@ -95,7 +96,7 @@ class SignInScreen extends StatelessWidget {
                                 child: const Text(
                                   'Forgot password?',
                                   style: TextStyle(
-                                    color: Color(0xffC8102E),
+                                    color: AppColors.red,
                                     fontSize: 12,
                                     fontWeight: FontWeight.w700,
                                   ),

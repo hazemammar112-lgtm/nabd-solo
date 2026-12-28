@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class AccountLinkText extends StatelessWidget {
   const AccountLinkText({
@@ -25,7 +26,7 @@ class AccountLinkText extends StatelessWidget {
             Text(
               questionText,
               style: const TextStyle(
-                color: Color(0xff344256),
+                color: AppColors.navy,
                 fontSize: 14,
               ),
             ),
@@ -35,7 +36,7 @@ class AccountLinkText extends StatelessWidget {
               child: Text(
                 linkText,
                 style: const TextStyle(
-                  color: Color(0xffC8102E),
+                  color:AppColors.red,
                   fontSize: 14,
                   fontWeight: FontWeight.w700,
                 ),
@@ -49,7 +50,7 @@ class AccountLinkText extends StatelessWidget {
             noteText!,
             textAlign: TextAlign.center,
             style: const TextStyle(
-              color: Color(0xff5B6778),
+              color:AppColors.textGrey,
               fontSize: 11,
               height: 1.4,
             ),

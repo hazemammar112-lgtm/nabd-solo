@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class BloodTypeChip extends StatelessWidget {
   const BloodTypeChip({
@@ -20,12 +21,12 @@ class BloodTypeChip extends StatelessWidget {
       
         alignment: Alignment.center,
         decoration: BoxDecoration(
-          color: isSelected ? const Color(0xffFDE8EB) : Colors.white,
+          color: isSelected ? AppColors.pinkSoft : AppColors.white,
           borderRadius: BorderRadius.circular(10),
           border: Border.all(
             color: isSelected
-                ? const Color(0xffC8102E)
-                : const Color(0xffE3E8EF),
+                ? AppColors.red
+                : AppColors.border,
             width: isSelected ? 2.5: 1.5,
           ),
         ),
@@ -33,8 +34,8 @@ class BloodTypeChip extends StatelessWidget {
           label,
           style: TextStyle(
             color: isSelected
-                ? const Color(0xffC8102E)
-                : const Color(0xff12233F),
+                ? AppColors.red
+                : AppColors.navy,
             fontSize: 14,
             fontWeight: FontWeight.w700,
           ),

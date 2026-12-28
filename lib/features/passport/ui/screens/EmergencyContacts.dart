@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/features/passport/ui/widgets/ContactCard.dart';
 import 'package:nabd_plus/features/passport/ui/widgets/OutlineAddButton.dart';
 import 'package:nabd_plus/core/widgets/PrimaryButton.dart';
@@ -11,7 +12,7 @@ class EmergencyContacts extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xffF5F7FA),
+      backgroundColor: AppColors.background,
       body: SafeArea(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -27,7 +28,7 @@ class EmergencyContacts extends StatelessWidget {
                     const Text(
                       'Who should we tell?',
                       style: TextStyle(
-                        color: Color(0xff12233F),
+                        color: AppColors.navy,
                         fontSize: 24,
                         fontWeight: FontWeight.w800,
                       ),
@@ -36,7 +37,7 @@ class EmergencyContacts extends StatelessWidget {
                     const Text(
                       'These people are shown to a responder only when it helps, and may be called during an emergency.',
                       style: TextStyle(
-                        color: Color(0xff5B6778),
+                        color: AppColors.textGrey,
                         fontSize: 14,
                         height: 1.4,
                       ),

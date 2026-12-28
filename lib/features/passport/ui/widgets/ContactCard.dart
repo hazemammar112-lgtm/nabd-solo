@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class ContactCard extends StatelessWidget {
   const ContactCard({
@@ -17,19 +18,19 @@ class ContactCard extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.white,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: const Color(0xffE3E8EF)),
+        border: Border.all(color: AppColors.border),
       ),
       child: Row(
         children: [
           CircleAvatar(
             radius: 20,
-            backgroundColor: const Color(0xffE3E8EF),
+            backgroundColor: AppColors.border,
             child: Text(
               name.isNotEmpty ? name[0] : '',
               style: const TextStyle(
-                color: Color(0xff12233F),
+                color: AppColors.navy,
                 fontSize: 14,
                 fontWeight: FontWeight.w700,
               ),
@@ -43,7 +44,7 @@ class ContactCard extends StatelessWidget {
                 Text(
                   name,
                   style: const TextStyle(
-                    color: Color(0xff12233F),
+                    color: AppColors.navy,
                     fontSize: 14,
                     fontWeight: FontWeight.w700,
                   ),
@@ -52,7 +53,7 @@ class ContactCard extends StatelessWidget {
                 Text(
                   details,
                   style: const TextStyle(
-                    color: Color(0xff5B6778),
+                    color: AppColors.textGrey,
                     fontSize: 12,
                   ),
                 ),
@@ -64,7 +65,7 @@ class ContactCard extends StatelessWidget {
             child: const Text(
               'Edit',
               style: TextStyle(
-                color: Color(0xffC8102E),
+                color: AppColors.red,
                 fontSize: 13,
                 fontWeight: FontWeight.w700,
               ),

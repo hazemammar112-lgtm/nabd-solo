@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/DarkAppBar.dart';
 import 'package:qr_flutter/qr_flutter.dart';
 
@@ -8,7 +9,7 @@ class EmergencyQrScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff12233F),
+      backgroundColor: AppColors.navy,
       appBar: DarkAppBar(title: 'Emergency QR'),
       body: SafeArea(
         child: Padding(
@@ -20,7 +21,7 @@ class EmergencyQrScreen extends StatelessWidget {
                 'Let a responder scan this to open a short, role-limited emergency session.',
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  color: Color(0xffC5D0E0),
+                  color: AppColors.lightGrey,
                   fontSize: 12,
                   height: 1.4,
                 ),
@@ -31,7 +32,7 @@ class EmergencyQrScreen extends StatelessWidget {
                 width: 220,
                 padding: const EdgeInsets.all(16),
                 decoration: BoxDecoration(
-                  color: Colors.white,
+                  color: AppColors.white,
                   borderRadius: BorderRadius.circular(20),
                 ),
                 child: Column(
@@ -43,11 +44,11 @@ class EmergencyQrScreen extends StatelessWidget {
                       padding: EdgeInsets.zero,
                       eyeStyle: const QrEyeStyle(
                         eyeShape: QrEyeShape.square,
-                        color: Color(0xff12233F),
+                        color: AppColors.navy,
                       ),
                       dataModuleStyle: const QrDataModuleStyle(
                         dataModuleShape: QrDataModuleShape.square,
-                        color: Color(0xff12233F),
+                        color: AppColors.navy,
                       ),
                     ),
                     const SizedBox(height: 12),
@@ -57,13 +58,13 @@ class EmergencyQrScreen extends StatelessWidget {
                         Icon(
                           Icons.access_time,
                           size: 14,
-                          color: Color(0xffC8102E),
+                          color: AppColors.red,
                         ),
                         SizedBox(width: 6),
                         Text(
                           'Expires in 04:32',
                           style: TextStyle(
-                            color: Color(0xff12233F),
+                            color: AppColors.navy,
                             fontSize: 12,
                             fontWeight: FontWeight.w600,
                           ),
@@ -76,8 +77,8 @@ class EmergencyQrScreen extends StatelessWidget {
                       child: const LinearProgressIndicator(
                         value: 0.9,
                         minHeight: 4,
-                        color: Color(0xffC8102E),
-                        backgroundColor: Color(0xffE3E8EF),
+                        color: AppColors.red,
+                        backgroundColor: AppColors.border,
                       ),
                     ),
                   ],
@@ -87,17 +88,17 @@ class EmergencyQrScreen extends StatelessWidget {
               const SizedBox(height: 16),
               OutlinedButton.icon(
                 onPressed: () {},
-                icon: const Icon(Icons.refresh, size: 16, color: Colors.white),
+                icon: const Icon(Icons.refresh, size: 16, color: AppColors.white),
                 label: const Text(
                   'Generate a new code',
                   style: TextStyle(
-                    color: Colors.white,
+                    color: AppColors.white,
                     fontSize: 12,
                     fontWeight: FontWeight.w600,
                   ),
                 ),
                 style: OutlinedButton.styleFrom(
-                  side: BorderSide(color: Colors.white.withValues(alpha: 0.3)),
+                  side: BorderSide(color: AppColors.white.withValues(alpha: 0.3)),
                   padding: const EdgeInsets.symmetric(
                     horizontal: 20,
                     vertical: 12,
@@ -112,7 +113,7 @@ class EmergencyQrScreen extends StatelessWidget {
                 width: double.infinity,
                 padding: const EdgeInsets.all(14),
                 decoration: BoxDecoration(
-                  color: const Color(0xff1C2F4D),
+                  color: AppColors.navyLight,
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: Row(
@@ -121,13 +122,13 @@ class EmergencyQrScreen extends StatelessWidget {
                       height: 36,
                       width: 36,
                       decoration: BoxDecoration(
-                        color: Colors.white.withValues(alpha: 0.12),
+                        color: AppColors.white.withValues(alpha: 0.12),
                         borderRadius: BorderRadius.circular(14),
                       ),
                       child: const Icon(
                         Icons.nfc,
                         size: 20,
-                        color: Colors.white,
+                        color: AppColors.white,
                       ),
                     ),
                     const SizedBox(width: 12),
@@ -138,7 +139,7 @@ class EmergencyQrScreen extends StatelessWidget {
                           Text(
                             'NFC tap is on',
                             style: TextStyle(
-                              color: Colors.white,
+                              color: AppColors.white,
                               fontSize: 13,
                               fontWeight: FontWeight.w700,
                             ),
@@ -147,7 +148,7 @@ class EmergencyQrScreen extends StatelessWidget {
                           Text(
                             "Hold the back of your phone to a \n responder's device.",
                             style: TextStyle(
-                              color: Color(0xffC5D0E0),
+                              color: AppColors.lightGrey,
                               fontSize: 11,
                               height: 1.3,
                             ),
@@ -165,14 +166,14 @@ class EmergencyQrScreen extends StatelessWidget {
                   const Icon(
                     Icons.shield_outlined,
                     size: 16,
-                    color: Color(0xffC5D0E0),
+                    color: AppColors.lightGrey,
                   ),
                   const SizedBox(width: 8),
                   const Expanded(
                     child: Text(
                       'Every scan is recorded in your access log, and you are notified when someone opens your profile.',
                       style: TextStyle(
-                        color: Color(0xffC5D0E0),
+                        color: AppColors.lightGrey,
                         fontSize: 11,
                         height: 1.4,
                       ),

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/NabdLogo.dart';
 import 'package:nabd_plus/features/onboarding/ui/screens/welcomeRole.dart';
 
@@ -23,7 +24,7 @@ class _SplashscreenState extends State<Splashscreen> {
       body: Container(
         height: double.infinity,
         width: double.infinity,
-        color: const Color(0xff12233F),
+        color: AppColors.navy,
         child: SafeArea(
           child: Column(
             children: [
@@ -32,13 +33,13 @@ class _SplashscreenState extends State<Splashscreen> {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     NabdLogo(
-                      textColor: Colors.white,
+                      textColor: AppColors.white,
                     ),
                     const SizedBox(height: 16),
                     const Text(
                       'Every second counts.',
                       style: TextStyle(
-                        color: Color(0xffC5D0E0),
+                        color: AppColors.lightGrey,
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
                       ),
@@ -55,8 +56,8 @@ class _SplashscreenState extends State<Splashscreen> {
                     child: const LinearProgressIndicator(
                       value: 0.35,
                       minHeight: 4,
-                      color: Color(0xffFF5C73),
-                      backgroundColor: Color(0xff2A3A57),
+                      color: AppColors.coral,
+                      backgroundColor: AppColors.navyLighter,
                     ),
                   ),
                 ),

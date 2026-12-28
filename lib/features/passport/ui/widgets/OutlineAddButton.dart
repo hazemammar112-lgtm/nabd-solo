@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class OutlineAddButton extends StatelessWidget {
   const OutlineAddButton({
@@ -18,8 +19,8 @@ class OutlineAddButton extends StatelessWidget {
       child: OutlinedButton(
         onPressed: onPressed,
         style: OutlinedButton.styleFrom(
-          backgroundColor: Colors.white,
-          side: const BorderSide(color: Color(0xffC5D0E0)),
+          backgroundColor: AppColors.white,
+          side: const BorderSide(color: AppColors.lightGrey),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(10),
           ),
@@ -27,7 +28,7 @@ class OutlineAddButton extends StatelessWidget {
         child: Text(
           text,
           style: const TextStyle(
-            color: Color(0xffC8102E),
+            color: AppColors.red,
             fontSize: 14,
             fontWeight: FontWeight.w700,
           ),

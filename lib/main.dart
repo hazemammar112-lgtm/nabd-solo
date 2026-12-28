@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 // import 'package:nabd_plus/features/emergency/ui/screens/LocationOffScreen.dart';
 // import 'package:nabd_plus/features/emergency/ui/screens/QrExpiredScreen.dart';
 // import 'package:nabd_plus/features/emergency/ui/screens/SosScreen.dart';
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
       title: 'Nabd+',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xffC8102E)),
+        colorScheme: ColorScheme.fromSeed(seedColor:AppColors.red ),
       ),
       home:  Splashscreen(),
 

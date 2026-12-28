@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/AccountLinkText.dart';
 import 'package:nabd_plus/core/widgets/AppTextfield.dart';
 import 'package:nabd_plus/core/widgets/PrimaryButton.dart';
@@ -19,9 +20,9 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xffF5F7FA),
+      backgroundColor: AppColors.background,
       appBar: AppBar(
-        backgroundColor: const Color(0xffF5F7FA),
+        backgroundColor: AppColors.background,
         elevation: 0,
         scrolledUnderElevation: 0,
         centerTitle: false,
@@ -34,13 +35,13 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
             child: Container(
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: Colors.white,
-                border: Border.all(color: const Color(0xffE3E8EF)),
+                color: AppColors.white,
+                border: Border.all(color: AppColors.border),
               ),
               child: const Icon(
                 Icons.arrow_back_ios_new,
                 size: 16,
-                color: Color(0xff12233F),
+                color: AppColors.navy,
               ),
             ),
           ),
@@ -55,14 +56,14 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
               Text(
                 'Create account',
                 style: TextStyle(
-                  color: Color(0xff12233F),
+                  color: AppColors.navy,
                   fontSize: 18,
                   fontWeight: FontWeight.w700,
                 ),
               ),
               Text(
                 'Step 1 · Your details',
-                style: TextStyle(color: Color(0xff5B6778), fontSize: 11),
+                style: TextStyle(color: AppColors.textGrey, fontSize: 11),
               ),
             ],
           ),
@@ -111,7 +112,7 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                       const Text(
                         'At least 8 characters, with a number.',
                         style: TextStyle(
-                          color: Color(0xff5B6778),
+                          color: AppColors.textGrey,
                           fontSize: 11,
                         ),
                       ),
@@ -125,14 +126,14 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                               value: agreed,
                               onChanged: (v) =>
                                   setState(() => agreed = v ?? false),
-                              activeColor: const Color(0xffC8102E),
+                              activeColor: AppColors.red,
                               materialTapTargetSize:
                                   MaterialTapTargetSize.shrinkWrap,
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(4),
                               ),
                               side: const BorderSide(
-                                color: Color(0xffC5D0E0),
+                                color: AppColors.lightGrey,
                                 width: 1.5,
                               ),
                             ),
@@ -142,7 +143,7 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                             child: Text(
                               'I agree to the terms and understand how my health data is shared, by role and only for a short time.',
                               style: TextStyle(
-                                color: Color(0xff344256),
+                                color: AppColors.textDark,
                                 fontSize: 12,
                                 height: 1.4,
                               ),

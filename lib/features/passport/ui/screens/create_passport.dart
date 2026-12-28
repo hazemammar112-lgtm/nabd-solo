@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/features/passport/ui/widgets/AddChip.dart';
 import 'package:nabd_plus/features/passport/ui/widgets/BloodTypeChip.dart';
 import 'package:nabd_plus/core/widgets/PrimaryButton.dart';
@@ -33,7 +34,7 @@ class _CreatePassportState extends State<CreatePassport> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xffF5F7FA),
+      backgroundColor: AppColors.background,
       body: SafeArea(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -49,7 +50,7 @@ class _CreatePassportState extends State<CreatePassport> {
                     const Text(
                       'Create your health passport',
                       style: TextStyle(
-                        color: Color(0xff12233F),
+                        color: AppColors.navy,
                         fontSize: 24,
                         fontWeight: FontWeight.w800,
                       ),
@@ -58,7 +59,7 @@ class _CreatePassportState extends State<CreatePassport> {
                     const Text(
                       'Blood group',
                       style: TextStyle(
-                        color: Color(0xff344256),
+                        color: AppColors.textDark,
                         fontSize: 13,
                         fontWeight: FontWeight.w600,
                       ),
@@ -84,7 +85,7 @@ class _CreatePassportState extends State<CreatePassport> {
                     const Text(
                       'Allergies',
                       style: TextStyle(
-                        color: Color(0xff344256),
+                        color: AppColors.textDark,
                         fontSize: 13,
                         fontWeight: FontWeight.w600,
                       ),
@@ -108,7 +109,7 @@ class _CreatePassportState extends State<CreatePassport> {
                     const Text(
                       'Chronic illnesses',
                       style: TextStyle(
-                        color: Color(0xff344256),
+                        color: AppColors.textDark,
                         fontSize: 13,
                         fontWeight: FontWeight.w600,
                       ),
@@ -132,7 +133,7 @@ class _CreatePassportState extends State<CreatePassport> {
                     const Text(
                       'Active prescriptions',
                       style: TextStyle(
-                        color: Color(0xff344256),
+                        color: AppColors.textDark,
                         fontSize: 13,
                         fontWeight: FontWeight.w600,
                       ),
@@ -157,7 +158,7 @@ class _CreatePassportState extends State<CreatePassport> {
                       width: double.infinity,
                       padding: const EdgeInsets.all(14),
                       decoration: BoxDecoration(
-                        color: const Color(0xffE8F0FB),
+                        color: AppColors.blueLightAlt,
                         borderRadius: BorderRadius.circular(12),
                       ),
                       child: const Row(
@@ -166,14 +167,14 @@ class _CreatePassportState extends State<CreatePassport> {
                           Icon(
                             Icons.lock_outline,
                             size: 18,
-                            color: Color(0xff3B5B8C),
+                            color: AppColors.blueGrey,
                           ),
                           SizedBox(width: 10),
                           Expanded(
                             child: Text(
                               'Your passport is stored encrypted. Only the parts your role allows are ever shown in an emergency.',
                               style: TextStyle(
-                                color: Color(0xff3B5B8C),
+                                color: AppColors.blueGrey,
                                 fontSize: 12,
                                 height: 1.4,
                               ),

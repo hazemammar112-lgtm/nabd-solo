@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/StepProgressBar.dart';
 import 'package:nabd_plus/features/passport/ui/screens/Home_Screen.dart';
 import '../../../../core/widgets/PrimaryButton.dart';
@@ -32,7 +33,7 @@ class ReviewPassport extends StatelessWidget {
                       Container(
                         padding: const EdgeInsets.symmetric(horizontal: 14),
                         decoration: BoxDecoration(
-                          color: Colors.white,
+                          color: AppColors.white,
                           borderRadius: BorderRadius.circular(12),
                         ),
                         child: const Column(

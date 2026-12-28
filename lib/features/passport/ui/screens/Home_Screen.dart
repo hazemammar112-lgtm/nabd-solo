@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/features/passport/ui/widgets/Section_Card.dart';
 import 'package:nabd_plus/features/emergency/ui/screens/EmergencyQrScreen.dart';
 import 'package:nabd_plus/features/emergency/ui/screens/SosScreen.dart';
@@ -16,7 +17,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xffF5F7FA),
+      backgroundColor: AppColors.background,
       body: SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.symmetric(horizontal: 20),
@@ -33,7 +34,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       Text(
                         'Good evening',
                         style: TextStyle(
-                          color: Color(0xff5B6778),
+                          color: AppColors.textGrey,
                           fontSize: 12,
                         ),
                       ),
@@ -41,7 +42,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       Text(
                         'Ammar Hazem',
                         style: TextStyle(
-                          color: Color(0xff12233F),
+                          color: AppColors.navy,
                           fontSize: 22,
                           fontWeight: FontWeight.w800,
                         ),
@@ -50,11 +51,11 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   const CircleAvatar(
                     radius: 20,
-                    backgroundColor: Color(0xff12233F),
+                    backgroundColor: AppColors.navy,
                     child: Text(
                       'AM',
                       style: TextStyle(
-                        color: Colors.white,
+                        color: AppColors.white,
                         fontSize: 13,
                         fontWeight: FontWeight.w700,
                       ),
@@ -77,7 +78,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   width: double.infinity,
                   padding: const EdgeInsets.all(14),
                   decoration: BoxDecoration(
-                    color: const Color(0xff12233F),
+                    color: AppColors.navy,
                     borderRadius: BorderRadius.circular(16),
                   ),
                   child: Row(
@@ -86,13 +87,13 @@ class _HomeScreenState extends State<HomeScreen> {
                         height: 48,
                         width: 48,
                         decoration: BoxDecoration(
-                          color: Colors.white,
+                          color: AppColors.white,
                           borderRadius: BorderRadius.circular(12),
                         ),
                         child: const Icon(
                           Icons.qr_code_2,
                           size: 28,
-                          color: Color(0xff12233F),
+                          color: AppColors.navy,
                         ),
                       ),
                       const SizedBox(width: 12),
@@ -103,7 +104,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             Text(
                               'Show emergency QR',
                               style: TextStyle(
-                                color: Colors.white,
+                                color: AppColors.white,
                                 fontSize: 15,
                                 fontWeight: FontWeight.w700,
                               ),
@@ -112,7 +113,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             Text(
                               'Opaque token. No medical data stored on it.',
                               style: TextStyle(
-                                color: Color(0xffC5D0E0),
+                                color: AppColors.lightGrey,
                                 fontSize: 12,
                                 height: 1.3,
                               ),
@@ -120,7 +121,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           ],
                         ),
                       ),
-                      const Icon(Icons.chevron_right, color: Colors.white),
+                      const Icon(Icons.chevron_right, color: AppColors.white),
                     ],
                   ),
                 ),
@@ -135,9 +136,9 @@ class _HomeScreenState extends State<HomeScreen> {
                       child: Container(
                         padding: const EdgeInsets.all(14),
                         decoration: BoxDecoration(
-                          color: Colors.white,
+                          color: AppColors.white,
                           borderRadius: BorderRadius.circular(14),
-                          border: Border.all(color: const Color(0xffE3E8EF)),
+                          border: Border.all(color: AppColors.border),
                         ),
                         child: const Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
@@ -146,7 +147,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             Text(
                               'BLOOD GROUP',
                               style: TextStyle(
-                                color: Color(0xff5B6778),
+                                color: AppColors.textGrey,
                                 fontSize: 10,
                                 letterSpacing: 0.6,
                               ),
@@ -155,7 +156,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             Text(
                               'A+',
                               style: TextStyle(
-                                color: Color(0xffC8102E),
+                                color: AppColors.red,
                                 fontSize: 36,
                                 fontWeight: FontWeight.w800,
                               ),
@@ -169,9 +170,9 @@ class _HomeScreenState extends State<HomeScreen> {
                       child: Container(
                         padding: const EdgeInsets.all(14),
                         decoration: BoxDecoration(
-                          color: Colors.white,
+                          color: AppColors.white,
                           borderRadius: BorderRadius.circular(14),
-                          border: Border.all(color: const Color(0xffE3E8EF)),
+                          border: Border.all(color: AppColors.border),
                         ),
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
@@ -180,7 +181,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             const Text(
                               'PROFILE',
                               style: TextStyle(
-                                color: Color(0xff5B6778),
+                                color: AppColors.textGrey,
                                 fontSize: 10,
                                 letterSpacing: 0.6,
                               ),
@@ -189,7 +190,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             const Text(
                               'Complete',
                               style: TextStyle(
-                                color: Color(0xff12233F),
+                                color: AppColors.navy,
                                 fontSize: 15,
                                 fontWeight: FontWeight.w700,
                               ),
@@ -200,15 +201,15 @@ class _HomeScreenState extends State<HomeScreen> {
                               child: const LinearProgressIndicator(
                                 value: 0.86,
                                 minHeight: 6,
-                                color: Color(0xff1E9E6A),
-                                backgroundColor: Color(0xffE3E8EF),
+                                color: AppColors.green,
+                                backgroundColor: AppColors.border,
                               ),
                             ),
                             const SizedBox(height: 6),
                             const Text(
                               '86% filled in',
                               style: TextStyle(
-                                color: Color(0xff5B6778),
+                                color: AppColors.textGrey,
                                 fontSize: 11,
                               ),
                             ),
@@ -224,32 +225,32 @@ class _HomeScreenState extends State<HomeScreen> {
               SectionCard(
                 title: 'Allergies',
                 items: const ['Penicillin', 'Peanuts'],
-                chipColor: const Color(0xffFDECEF),
-                chipTextColor: const Color(0xff8A0A20),
+                chipColor: AppColors.pink,
+                chipTextColor: AppColors.redDarker,
                 onEdit: () {},
               ),
               const SizedBox(height: 10),
               SectionCard(
                 title: 'Chronic conditions',
                 items: const ['Asthma'],
-                chipColor: const Color(0xffE6EEFA),
-                chipTextColor: const Color(0xff12233F),
+                chipColor: AppColors.blueLight,
+                chipTextColor: AppColors.navy,
                 onEdit: () {},
               ),
               const SizedBox(height: 10),
               SectionCard(
                 title: 'Active prescriptions',
                 items: const ['Salbutamol inhaler'],
-                chipColor: const Color(0xffE6EEFA),
-                chipTextColor: const Color(0xff12233F),
+                chipColor: AppColors.blueLight,
+                chipTextColor: AppColors.navy,
                 onEdit: () {},
               ),
               const SizedBox(height: 10),
               SectionCard(
                 title: 'Emergency contacts',
                 items: const ['Omar Hassan · Brother', 'Mona Ali · Mother'],
-                chipColor: const Color(0xffE3F5EE),
-                chipTextColor: const Color(0xff0F6B4A),
+                chipColor: AppColors.greenLight,
+                chipTextColor: AppColors.greenDark,
                 onEdit: () {},
               ),
               const SizedBox(height: 20),
@@ -278,9 +279,9 @@ class _HomeScreenState extends State<HomeScreen> {
           }
         },
         type: BottomNavigationBarType.fixed,
-        backgroundColor: Colors.white,
-        selectedItemColor: const Color(0xffC8102E),
-        unselectedItemColor: const Color(0xff5B6778),
+        backgroundColor: AppColors.white,
+        selectedItemColor: AppColors.red,
+        unselectedItemColor: AppColors.textGrey,
         selectedFontSize: 12,
         unselectedFontSize: 12,
         items: const [

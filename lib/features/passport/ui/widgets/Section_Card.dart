@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class SectionCard extends StatelessWidget {
   const SectionCard({
@@ -24,9 +25,9 @@ class SectionCard extends StatelessWidget {
       width: double.infinity,
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.white,
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: const Color(0xffE3E8EF)),
+        border: Border.all(color: AppColors.border),
       ),
       child: Column(
         
@@ -40,7 +41,7 @@ class SectionCard extends StatelessWidget {
               Text(
                 title,
                 style: const TextStyle(
-                  color: Color(0xff12233F),
+                  color: AppColors.navy,
                   fontSize: 14,
                   fontWeight: FontWeight.w700,
                 ),
@@ -50,7 +51,7 @@ class SectionCard extends StatelessWidget {
                 child: const Text(
                   'Edit',
                   style: TextStyle(
-                    color: Color(0xffA30D26),
+                    color: AppColors.redDark,
                     fontSize: 13,
                     fontWeight: FontWeight.w800,
                   ),

@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class DarkAppBar extends StatelessWidget implements PreferredSizeWidget {
   const DarkAppBar({
     super.key,
     required this.title,
-    this.backgroundColor = const Color(0xff12233F),
-    this.foregroundColor = Colors.white,
+    this.backgroundColor = AppColors.navy,
+    this.foregroundColor = AppColors.white,
   });
 
   final String title;

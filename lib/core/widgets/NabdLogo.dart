@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class NabdLogo extends StatelessWidget {
   const NabdLogo({
     super.key,
     this.height = 64,
-    this.textColor = Colors.white,
-    this.plusColor = const Color(0xffFF5C73),
+    this.textColor = AppColors.white,
+    this.plusColor = AppColors.coral,
   });
 
   final double height;
@@ -24,7 +25,7 @@ class NabdLogo extends StatelessWidget {
               height: 64,
               width: 64,
               decoration: BoxDecoration(
-                color: const Color(0xffC8102E),
+                color: AppColors.red,
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Stack(
@@ -35,7 +36,7 @@ class NabdLogo extends StatelessWidget {
                     padding: const EdgeInsets.only(top: 10),
                     child: Image.asset(
                       'assets/vital_signs.png',
-                      color: const Color(0xffC8102E),
+                      color: AppColors.red,
                       width: 60,
                       height: 55,
                     ),

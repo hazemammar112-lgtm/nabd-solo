@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class SecondaryButton extends StatelessWidget {
   const SecondaryButton({
@@ -19,18 +20,18 @@ class SecondaryButton extends StatelessWidget {
       height: 48,
       child: OutlinedButton.icon(
         onPressed: onPressed,
-        icon: Icon(icon, size: 20, color: const Color(0xff12233F)),
+        icon: Icon(icon, size: 20, color: AppColors.navy),
         label: Text(
           text,
           style: const TextStyle(
-            color: Color(0xff12233F),
+            color: AppColors.navy,
             fontSize: 15,
             fontWeight: FontWeight.w700,
           ),
         ),
         style: OutlinedButton.styleFrom(
-          backgroundColor: Colors.white,
-          side: const BorderSide(color: Color(0xffE3E8EF)),
+          backgroundColor: AppColors.white,
+          side: const BorderSide(color: AppColors.border),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(10),
           ),

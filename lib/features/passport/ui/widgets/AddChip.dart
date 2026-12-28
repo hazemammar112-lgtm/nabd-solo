@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class AddChip extends StatelessWidget {
   const AddChip({super.key, required this.onTap});
@@ -12,14 +13,14 @@ class AddChip extends StatelessWidget {
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
         decoration: BoxDecoration(
-          color: const Color(0xffFDE8EB),
+          color: AppColors.pinkSoft,
           borderRadius: BorderRadius.circular(20),
-          border: Border.all(color: const Color(0xffC8102E)),
+          border: Border.all(color: AppColors.red),
         ),
         child: const Text(
           '+ Add',
           style: TextStyle(
-            color: Color(0xffC8102E),
+            color: AppColors.red,
             fontSize: 14,
             fontWeight: FontWeight.w600,
           ),

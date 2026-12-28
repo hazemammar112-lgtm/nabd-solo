@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/AccountLinkText.dart';
 import 'package:nabd_plus/core/widgets/NabdLogo.dart';
 import 'package:nabd_plus/core/widgets/PrimaryButton.dart';
@@ -22,8 +23,8 @@ class _WelcomeroleState extends State<Welcomerole> {
       appBar: AppBar(
         title: const NabdLogo(
           height: 28,
-          textColor: Color(0xff12233F),
-          plusColor: Color(0xffC8102E),
+          textColor: AppColors.navy,
+          plusColor: AppColors.red,
         ),
         centerTitle: true,
       ),
@@ -35,7 +36,7 @@ class _WelcomeroleState extends State<Welcomerole> {
             const Text(
               'Who is using Nabd+?',
               style: TextStyle(
-                color: Color(0xff0E1A2B),
+                color: AppColors.darkNavy,
                 fontSize: 26,
                 fontWeight: FontWeight.w700,
               ),
@@ -44,7 +45,7 @@ class _WelcomeroleState extends State<Welcomerole> {
             const Text(
               'Pick the option that fits you. It decides what you see after you sign in.',
               style: TextStyle(
-                color: Color(0xff344256),
+                color: AppColors.textDark,
                 fontSize: 14,
                 height: 1.4,
                 fontWeight: FontWeight.w400,

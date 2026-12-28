@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:nabd_plus/core/constants/app_colors.dart';
 
 class StepProgressBar extends StatelessWidget {
   final int currentStep;
@@ -27,13 +28,13 @@ class StepProgressBar extends StatelessWidget {
                 height: 36,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: Colors.white,
-                  border: Border.all(color: const Color(0xffE3E8EF)),
+                  color: AppColors.white,
+                  border: Border.all(color: AppColors.border),
                 ),
                 child: const Icon(
                   Icons.arrow_back_ios_new,
                   size: 16,
-                  color: Color(0xff12233F),
+                  color: AppColors.navy,
                 ),
               ),
             ),
@@ -46,7 +47,7 @@ class StepProgressBar extends StatelessWidget {
                 children: [
                   Text(
                     'Step $currentStep of $totalSteps · Medical basics',
-                    style: TextStyle(fontSize: 13, color: Color(0xff64748B)),
+                    style: TextStyle(fontSize: 13, color: AppColors.mutedGrey),
                   ),
                   const SizedBox(height: 8),
                   Row(
@@ -57,8 +58,8 @@ class StepProgressBar extends StatelessWidget {
                           margin: const EdgeInsets.symmetric(horizontal: 3),
                           decoration: BoxDecoration(
                             color: index < currentStep
-                                ? const Color(0xFFC8102E)
-                                : const Color(0xFFD1D5DB),
+                                ? AppColors.red
+                                : AppColors.greyBorder,
                             borderRadius: BorderRadius.circular(2),
                           ),
                         ),
