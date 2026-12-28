@@ -62,6 +62,21 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     ),
                   ),
+                  TextButton(
+                    onPressed: () {
+                      context.setLocale(
+                        Locale(context.locale.languageCode == 'en' ? 'ar' : 'en'),
+                      );
+                    },
+                    child: Text(
+                      context.locale.languageCode == 'en' ? '\u0639' : 'EN',
+                      style: TextStyle(
+                        color: AppColors.navy,
+                        fontSize: 13,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
                 ],
               ),
 
