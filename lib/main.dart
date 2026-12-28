@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/features/emergency/ui/screens/LocationOffScreen.dart';
-import 'package:nabd_plus/features/emergency/ui/screens/QrExpiredScreen.dart';
-import 'package:nabd_plus/features/emergency/ui/screens/SosScreen.dart';
+// import 'package:nabd_plus/features/emergency/ui/screens/LocationOffScreen.dart';
+// import 'package:nabd_plus/features/emergency/ui/screens/QrExpiredScreen.dart';
+// import 'package:nabd_plus/features/emergency/ui/screens/SosScreen.dart';
 import 'package:nabd_plus/features/splash/ui/screens/Splashscreen.dart';
 
 void main() {
