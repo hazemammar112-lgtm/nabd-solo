@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/Category/Section_Card.dart';
-import 'package:nabd_plus/screens/EmergencyQrScreen.dart';
+import 'package:nabd_plus/features/passport/ui/widgets/Section_Card.dart';
+import 'package:nabd_plus/features/emergency/ui/screens/EmergencyQrScreen.dart';
+import 'package:nabd_plus/features/emergency/ui/screens/SosScreen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -66,9 +67,11 @@ class _HomeScreenState extends State<HomeScreen> {
               GestureDetector(
                 onTap: () {
                   Navigator.push(
-  context,
-  MaterialPageRoute(builder: (context) => const EmergencyQrScreen()),
-);
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const EmergencyQrScreen(),
+                    ),
+                  );
                 },
                 child: Container(
                   width: double.infinity,
@@ -170,48 +173,46 @@ class _HomeScreenState extends State<HomeScreen> {
                           borderRadius: BorderRadius.circular(14),
                           border: Border.all(color: const Color(0xffE3E8EF)),
                         ),
-                        child: Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              const Text(
-                                'PROFILE',
-                                style: TextStyle(
-                                  color: Color(0xff5B6778),
-                                  fontSize: 10,
-                                  letterSpacing: 0.6,
-                                ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            const Text(
+                              'PROFILE',
+                              style: TextStyle(
+                                color: Color(0xff5B6778),
+                                fontSize: 10,
+                                letterSpacing: 0.6,
                               ),
-                              const SizedBox(height: 4),
-                              const Text(
-                                'Complete',
-                                style: TextStyle(
-                                  color: Color(0xff12233F),
-                                  fontSize: 15,
-                                  fontWeight: FontWeight.w700,
-                                ),
+                            ),
+                            const SizedBox(height: 4),
+                            const Text(
+                              'Complete',
+                              style: TextStyle(
+                                color: Color(0xff12233F),
+                                fontSize: 15,
+                                fontWeight: FontWeight.w700,
                               ),
-                              const SizedBox(height: 8),
-                              ClipRRect(
-                                borderRadius: BorderRadius.circular(4),
-                                child: const LinearProgressIndicator(
-                                  value: 0.86,
-                                  minHeight: 6,
-                                  color: Color(0xff1E9E6A),
-                                  backgroundColor: Color(0xffE3E8EF),
-                                ),
+                            ),
+                            const SizedBox(height: 8),
+                            ClipRRect(
+                              borderRadius: BorderRadius.circular(4),
+                              child: const LinearProgressIndicator(
+                                value: 0.86,
+                                minHeight: 6,
+                                color: Color(0xff1E9E6A),
+                                backgroundColor: Color(0xffE3E8EF),
                               ),
-                              const SizedBox(height: 6),
-                              const Text(
-                                '86% filled in',
-                                style: TextStyle(
-                                  color: Color(0xff5B6778),
-                                  fontSize: 11,
-                                ),
+                            ),
+                            const SizedBox(height: 6),
+                            const Text(
+                              '86% filled in',
+                              style: TextStyle(
+                                color: Color(0xff5B6778),
+                                fontSize: 11,
                               ),
-                            ],
-                          ),
+                            ),
+                          ],
                         ),
                       ),
                     ),
@@ -219,46 +220,39 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
               ),
 
-             
-
-
-
-
               const SizedBox(height: 16),
-SectionCard(
-  title: 'Allergies',
-  items: const ['Penicillin', 'Peanuts'],
-  chipColor: const Color(0xffFDECEF),
-  chipTextColor: const Color(0xff8A0A20),
-  onEdit: () {},
-),
-const SizedBox(height: 10),
-SectionCard(
-  title: 'Chronic conditions',
-  items: const ['Asthma'],
-  chipColor: const Color(0xffE6EEFA),
-  chipTextColor: const Color(0xff12233F),
-  onEdit: () {},
-),
-const SizedBox(height: 10),
-SectionCard(
-  title: 'Active prescriptions',
-  items: const ['Salbutamol inhaler'],
-  chipColor: const Color(0xffE6EEFA),
-  chipTextColor: const Color(0xff12233F),
-  onEdit: () {},
-),
-const SizedBox(height: 10),
-SectionCard(
-  title: 'Emergency contacts',
-  items: const ['Omar Hassan · Brother', 'Mona Ali · Mother'],
-  chipColor: const Color(0xffE3F5EE),
-  chipTextColor: const Color(0xff0F6B4A),
-  onEdit: () {},
-),
-const SizedBox(height: 20),
-
-            
+              SectionCard(
+                title: 'Allergies',
+                items: const ['Penicillin', 'Peanuts'],
+                chipColor: const Color(0xffFDECEF),
+                chipTextColor: const Color(0xff8A0A20),
+                onEdit: () {},
+              ),
+              const SizedBox(height: 10),
+              SectionCard(
+                title: 'Chronic conditions',
+                items: const ['Asthma'],
+                chipColor: const Color(0xffE6EEFA),
+                chipTextColor: const Color(0xff12233F),
+                onEdit: () {},
+              ),
+              const SizedBox(height: 10),
+              SectionCard(
+                title: 'Active prescriptions',
+                items: const ['Salbutamol inhaler'],
+                chipColor: const Color(0xffE6EEFA),
+                chipTextColor: const Color(0xff12233F),
+                onEdit: () {},
+              ),
+              const SizedBox(height: 10),
+              SectionCard(
+                title: 'Emergency contacts',
+                items: const ['Omar Hassan · Brother', 'Mona Ali · Mother'],
+                chipColor: const Color(0xffE3F5EE),
+                chipTextColor: const Color(0xff0F6B4A),
+                onEdit: () {},
+              ),
+              const SizedBox(height: 20),
             ],
           ),
         ),
@@ -266,7 +260,23 @@ const SizedBox(height: 20),
 
       bottomNavigationBar: BottomNavigationBar(
         currentIndex: currentIndex,
-        onTap: (index) => setState(() => currentIndex = index),
+        onTap: (index) {
+          if (index == 1) {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (context) => const EmergencyQrScreen(),
+              ),
+            );
+          } else if (index == 2) {
+            Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) => const SosScreen()),
+            );
+          } else {
+            setState(() => currentIndex = index);
+          }
+        },
         type: BottomNavigationBarType.fixed,
         backgroundColor: Colors.white,
         selectedItemColor: const Color(0xffC8102E),

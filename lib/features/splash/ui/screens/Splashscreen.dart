@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/Category/NabdLogo.dart';
-import 'package:nabd_plus/screens/welcomeRole.dart';
+import 'package:nabd_plus/core/widgets/NabdLogo.dart';
+import 'package:nabd_plus/features/onboarding/ui/screens/welcomeRole.dart';
 
 class Splashscreen extends StatefulWidget {
   const Splashscreen({super.key});

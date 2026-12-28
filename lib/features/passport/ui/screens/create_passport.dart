@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/Category/AddChip.dart';
-import 'package:nabd_plus/Category/BloodTypeChip.dart';
-import 'package:nabd_plus/Category/PrimaryButton.dart';
-import 'package:nabd_plus/Category/StepProgressBar.dart';
-import 'package:nabd_plus/Category/TagChip.dart';
-import 'package:nabd_plus/screens/EmergencyContacts.dart';
+import 'package:nabd_plus/features/passport/ui/widgets/AddChip.dart';
+import 'package:nabd_plus/features/passport/ui/widgets/BloodTypeChip.dart';
+import 'package:nabd_plus/core/widgets/PrimaryButton.dart';
+import 'package:nabd_plus/core/widgets/StepProgressBar.dart';
+import 'package:nabd_plus/features/passport/ui/widgets/TagChip.dart';
+import 'package:nabd_plus/features/passport/ui/screens/EmergencyContacts.dart';
 
 class CreatePassport extends StatefulWidget {
   const CreatePassport({super.key});

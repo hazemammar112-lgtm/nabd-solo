@@ -1,3 +1,4 @@
+
 import 'package:flutter/material.dart';
 
 class PrimaryButton extends StatelessWidget {
@@ -5,10 +6,14 @@ class PrimaryButton extends StatelessWidget {
     super.key,
     required this.text,
     required this.onPressed,
+     this.color = const Color(0xffC8102E),
+    this.textColor = Colors.white,
   });
 
   final String text;
   final VoidCallback onPressed;
+    final Color color;
+  final Color textColor;
 
   @override
   Widget build(BuildContext context) {
@@ -18,8 +23,8 @@ class PrimaryButton extends StatelessWidget {
       child: ElevatedButton(
         onPressed: onPressed,
         style: ElevatedButton.styleFrom(
-          backgroundColor: const Color(0xffC8102E),
-          foregroundColor: Colors.white,
+          backgroundColor: color,
+          foregroundColor: textColor,
           elevation: 0,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(10),
@@ -29,7 +34,7 @@ class PrimaryButton extends StatelessWidget {
           text,
           style: const TextStyle(
             fontSize: 16,
-            fontWeight: FontWeight.w700,
+            fontWeight: FontWeight.w600,
           ),
         ),
       ),

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/Category/AlertRow.dart';
-import 'package:nabd_plus/Category/DarkAppBar.dart';
+import 'package:nabd_plus/features/emergency/ui/widgets/AlertRow.dart';
+import 'package:nabd_plus/core/widgets/DarkAppBar.dart';
+import 'package:nabd_plus/features/emergency/ui/screens/LocationOffScreen.dart';
 
 class SosScreen extends StatelessWidget {
   const SosScreen({super.key});
@@ -31,48 +32,58 @@ class SosScreen extends StatelessWidget {
               ),
               SizedBox(height: 36),
               Center(
-                child: Container(
-                  height: 230,
-                  width: 230,
-                  decoration: const BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: Color(0xffF9D3D9),
-                  ),
-                  child: Center(
-                    child: Container(
-                      height: 180,
-                      width: 180,
-                      decoration: const BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: Color(0xffEFA3AE),
+                child: GestureDetector(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => LocationOffScreen(),
                       ),
-                      child: Center(
-                        child: Container(
-                          height: 130,
-                          width: 130,
-                          decoration: const BoxDecoration(
-                            shape: BoxShape.circle,
-                            color: Color(0xffC8102E),
-                          ),
-                          child: const Column(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              Text(
-                                'SOS',
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 32,
-                                  fontWeight: FontWeight.w800,
+                    );
+                  },
+                  child: Container(
+                    height: 230,
+                    width: 230,
+                    decoration: const BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: Color(0xffF9D3D9),
+                    ),
+                    child: Center(
+                      child: Container(
+                        height: 180,
+                        width: 180,
+                        decoration: const BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: Color(0xffEFA3AE),
+                        ),
+                        child: Center(
+                          child: Container(
+                            height: 130,
+                            width: 130,
+                            decoration: const BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: Color(0xffC8102E),
+                            ),
+                            child: const Column(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              children: [
+                                Text(
+                                  'SOS',
+                                  style: TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 32,
+                                    fontWeight: FontWeight.w800,
+                                  ),
                                 ),
-                              ),
-                              Text(
-                                'Hold to send',
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 11,
+                                Text(
+                                  'Hold to send',
+                                  style: TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 11,
+                                  ),
                                 ),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
                         ),
                       ),
@@ -155,7 +166,7 @@ class SosScreen extends StatelessWidget {
                         color: Color(0xff5B6778),
                         fontSize: 10,
                         letterSpacing: 0.6,
-                        fontWeight: FontWeight(700)
+                        fontWeight: FontWeight(700),
                       ),
                     ),
                     SizedBox(height: 6),
@@ -172,46 +183,40 @@ class SosScreen extends StatelessWidget {
                 ),
               ),
 
-
-
-
-
-
-
               const SizedBox(height: 20),
-SizedBox(
-  width: double.infinity,
-  height: 44,
-  child: OutlinedButton(
-    onPressed: () {},
-    style: OutlinedButton.styleFrom(
-      backgroundColor: Colors.white,
-      side: const BorderSide(color: Color(0xffE3E8EF)),
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(10),
-      ),
-    ),
-    child: const Text(
-      'Report for someone else',
-      style: TextStyle(
-        color: Color(0xff12233F),
-        fontSize: 13,
-        fontWeight: FontWeight.w600,
-      ),
-    ),
-  ),
-),
-const Spacer(),
-const Text(
-  'Nabd+ does not contact official emergency services. If you can, call your local emergency number as well.',
-  textAlign: TextAlign.center,
-  style: TextStyle(
-    color: Color(0xff5B6778),
-    fontSize: 10,
-    height: 1.4,
-  ),
-),
-const SizedBox(height: 22),
+              SizedBox(
+                width: double.infinity,
+                height: 44,
+                child: OutlinedButton(
+                  onPressed: () {},
+                  style: OutlinedButton.styleFrom(
+                    backgroundColor: Colors.white,
+                    side: const BorderSide(color: Color(0xffE3E8EF)),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                  ),
+                  child: const Text(
+                    'Report for someone else',
+                    style: TextStyle(
+                      color: Color(0xff12233F),
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ),
+              ),
+              const Spacer(),
+              const Text(
+                'Nabd+ does not contact official emergency services. If you can, call your local emergency number as well.',
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  color: Color(0xff5B6778),
+                  fontSize: 10,
+                  height: 1.4,
+                ),
+              ),
+              const SizedBox(height: 22),
             ],
           ),
         ),

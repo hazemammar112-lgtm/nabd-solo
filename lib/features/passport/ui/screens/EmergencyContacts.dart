@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/Category/ContactCard.dart';
-import 'package:nabd_plus/Category/OutlineAddButton.dart';
-import 'package:nabd_plus/Category/PrimaryButton.dart';
-import 'package:nabd_plus/Category/StepProgressBar.dart';
-import 'package:nabd_plus/screens/review_passport.dart';
+import 'package:nabd_plus/features/passport/ui/widgets/ContactCard.dart';
+import 'package:nabd_plus/features/passport/ui/widgets/OutlineAddButton.dart';
+import 'package:nabd_plus/core/widgets/PrimaryButton.dart';
+import 'package:nabd_plus/core/widgets/StepProgressBar.dart';
+import 'package:nabd_plus/features/passport/ui/screens/review_passport.dart';
 
 class EmergencyContacts extends StatelessWidget {
   const EmergencyContacts({super.key});

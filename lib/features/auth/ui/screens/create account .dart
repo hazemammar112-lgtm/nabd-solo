@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/Category/AccountLinkText.dart';
-import 'package:nabd_plus/Category/AppTextfield.dart';
-import 'package:nabd_plus/Category/PrimaryButton.dart';
-import 'package:nabd_plus/Category/RoleInfoCard.dart';
-import 'package:nabd_plus/screens/SignInScreen.dart';
-import 'package:nabd_plus/screens/create_passport.dart';
+import 'package:nabd_plus/core/widgets/AccountLinkText.dart';
+import 'package:nabd_plus/core/widgets/AppTextfield.dart';
+import 'package:nabd_plus/core/widgets/PrimaryButton.dart';
+import 'package:nabd_plus/core/widgets/RoleInfoCard.dart';
+import 'package:nabd_plus/features/auth/ui/screens/SignInScreen.dart';
+import 'package:nabd_plus/features/passport/ui/screens/create_passport.dart';
 
 class CreateAccountScreen extends StatefulWidget {
   const CreateAccountScreen({super.key});

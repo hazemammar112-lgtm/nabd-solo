@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/Category/StepProgressBar.dart';
-import 'package:nabd_plus/screens/Home_Screen.dart';
-import '../Category/PrimaryButton.dart';
+import 'package:nabd_plus/core/widgets/StepProgressBar.dart';
+import 'package:nabd_plus/features/passport/ui/screens/Home_Screen.dart';
+import '../../../../core/widgets/PrimaryButton.dart';
 
 class ReviewPassport extends StatelessWidget {
   const ReviewPassport({super.key});

@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:nabd_plus/screens/Splashscreen.dart';
+import 'package:nabd_plus/features/emergency/ui/screens/LocationOffScreen.dart';
+import 'package:nabd_plus/features/emergency/ui/screens/QrExpiredScreen.dart';
+import 'package:nabd_plus/features/emergency/ui/screens/SosScreen.dart';
+import 'package:nabd_plus/features/splash/ui/screens/Splashscreen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -16,7 +19,9 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xffC8102E)),
       ),
-      home: const Splashscreen(),
+      home:  Splashscreen(),
+
+      
     );
   }
 }
