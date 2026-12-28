@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 
@@ -46,7 +47,7 @@ class StepProgressBar extends StatelessWidget {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Text(
-                    'Step $currentStep of $totalSteps · Medical basics',
+                    '${'step_progress'.tr(args: [currentStep.toString(), totalSteps.toString()])} · $title',
                     style: TextStyle(fontSize: 13, color: AppColors.mutedGrey),
                   ),
                   const SizedBox(height: 8),

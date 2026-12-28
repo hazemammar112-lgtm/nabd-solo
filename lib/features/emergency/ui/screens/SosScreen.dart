@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/features/emergency/ui/widgets/AlertRow.dart';
@@ -12,7 +13,7 @@ class SosScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppColors.pink,
       appBar: DarkAppBar(
-        title: 'Emergency SOS',
+        title: 'emergency.sos_title'.tr(),
         backgroundColor: AppColors.pink,
         foregroundColor: AppColors.navy,
       ),
@@ -22,8 +23,8 @@ class SosScreen extends StatelessWidget {
           child: Column(
             children: [
               const SizedBox(height: 15),
-              const Text(
-                'Press and hold for 3 seconds. Your live location and identity token go to nearby responders and hospitals.',
+              Text(
+                'sos.instruction'.tr(),
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: AppColors.textDark,
@@ -65,11 +66,11 @@ class SosScreen extends StatelessWidget {
                               shape: BoxShape.circle,
                               color: AppColors.red,
                             ),
-                            child: const Column(
+                            child: Column(
                               mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                Text(
-                                  'SOS',
+                                  children: [
+                                    Text(
+                                      'sos.sos'.tr(),
                                   style: TextStyle(
                                     color: AppColors.white,
                                     fontSize: 32,
@@ -77,7 +78,7 @@ class SosScreen extends StatelessWidget {
                                   ),
                                 ),
                                 Text(
-                                  'Hold to send',
+                                  'sos.hold_to_send'.tr(),
                                   style: TextStyle(
                                     color: AppColors.white,
                                     fontSize: 11,
@@ -117,12 +118,12 @@ class SosScreen extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(width: 10),
-                    const Expanded(
+                    Expanded(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'Live GPS locked',
+                            'sos.gps_locked'.tr(),
                             style: TextStyle(
                               color: AppColors.greenDark,
                               fontSize: 10,
@@ -138,7 +139,7 @@ class SosScreen extends StatelessWidget {
                             ),
                           ),
                           Text(
-                            'Accuracy 8 m · updated just now',
+                            'sos.gps_accuracy'.tr(),
                             style: TextStyle(
                               color: AppColors.textGrey,
                               fontSize: 10,
@@ -158,11 +159,11 @@ class SosScreen extends StatelessWidget {
                   color: AppColors.white,
                   borderRadius: BorderRadius.circular(14),
                 ),
-                child: const Column(
+                child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'WILL BE ALERTED',
+                      'sos.will_be_alerted'.tr(),
                       style: TextStyle(
                         color: AppColors.textGrey,
                         fontSize: 10,
@@ -172,12 +173,12 @@ class SosScreen extends StatelessWidget {
                     ),
                     SizedBox(height: 6),
                     AlertRow(
-                      text: 'Nearby first responders',
+                      text: 'sos.nearby_first_responders'.tr(),
                       count: '3 within 2 km',
                     ),
-                    AlertRow(text: 'Registered hospitals', count: '2 nearest'),
+                    AlertRow(text: 'sos.registered_hospitals'.tr(), count: '2 nearest'),
                     AlertRow(
-                      text: 'Your emergency contacts',
+                      text: 'sos.your_emergency_contacts'.tr(),
                       count: '2 people',
                     ),
                   ],
@@ -197,8 +198,8 @@ class SosScreen extends StatelessWidget {
                       borderRadius: BorderRadius.circular(10),
                     ),
                   ),
-                  child: const Text(
-                    'Report for someone else',
+                  child: Text(
+                    'sos.report_for_someone_else'.tr(),
                     style: TextStyle(
                       color: AppColors.navy,
                       fontSize: 13,
@@ -208,8 +209,8 @@ class SosScreen extends StatelessWidget {
                 ),
               ),
               const Spacer(),
-              const Text(
-                'Nabd+ does not contact official emergency services. If you can, call your local emergency number as well.',
+              Text(
+                'emergency.no_official_services'.tr(),
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: AppColors.textGrey,

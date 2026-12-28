@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 
@@ -49,8 +50,8 @@ class RoleInfoCard extends StatelessWidget {
           ),
           GestureDetector(
             onTap: onChange,
-            child: const Text(
-              'Change',
+            child: Text(
+              'common.change'.tr(),
               style: TextStyle(
                 color: AppColors.red,
                 fontSize: 13,

@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/NabdLogo.dart';
@@ -36,8 +37,8 @@ class _SplashscreenState extends State<Splashscreen> {
                       textColor: AppColors.white,
                     ),
                     const SizedBox(height: 16),
-                    const Text(
-                      'Every second counts.',
+                    Text(
+                      'common.tagline'.tr(),
                       style: TextStyle(
                         color: AppColors.lightGrey,
                         fontSize: 16,

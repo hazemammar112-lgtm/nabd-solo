@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/DarkAppBar.dart';
@@ -10,7 +11,7 @@ class EmergencyQrScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.navy,
-      appBar: DarkAppBar(title: 'Emergency QR'),
+      appBar: DarkAppBar(title: 'emergency.qr_title'.tr()),
       body: SafeArea(
         child: Padding(
           padding: EdgeInsets.symmetric(horizontal: 20),
@@ -18,7 +19,7 @@ class EmergencyQrScreen extends StatelessWidget {
             children: [
               SizedBox(height: 12),
               Text(
-                'Let a responder scan this to open a short, role-limited emergency session.',
+                'emergency.qr_description'.tr(),
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: AppColors.lightGrey,
@@ -52,7 +53,7 @@ class EmergencyQrScreen extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 12),
-                    const Row(
+                    Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(
@@ -62,7 +63,7 @@ class EmergencyQrScreen extends StatelessWidget {
                         ),
                         SizedBox(width: 6),
                         Text(
-                          'Expires in 04:32',
+                          'emergency.expires_in'.tr(),
                           style: TextStyle(
                             color: AppColors.navy,
                             fontSize: 12,
@@ -89,8 +90,8 @@ class EmergencyQrScreen extends StatelessWidget {
               OutlinedButton.icon(
                 onPressed: () {},
                 icon: const Icon(Icons.refresh, size: 16, color: AppColors.white),
-                label: const Text(
-                  'Generate a new code',
+                label: Text(
+                  'emergency.generate_new_code'.tr(),
                   style: TextStyle(
                     color: AppColors.white,
                     fontSize: 12,
@@ -132,12 +133,12 @@ class EmergencyQrScreen extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(width: 12),
-                    const Expanded(
+                    Expanded(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'NFC tap is on',
+                            'emergency.nfc_tap_on'.tr(),
                             style: TextStyle(
                               color: AppColors.white,
                               fontSize: 13,
@@ -146,7 +147,7 @@ class EmergencyQrScreen extends StatelessWidget {
                           ),
                           SizedBox(height: 2),
                           Text(
-                            "Hold the back of your phone to a \n responder's device.",
+                            'emergency.nfc_instruction'.tr(),
                             style: TextStyle(
                               color: AppColors.lightGrey,
                               fontSize: 11,
@@ -169,9 +170,9 @@ class EmergencyQrScreen extends StatelessWidget {
                     color: AppColors.lightGrey,
                   ),
                   const SizedBox(width: 8),
-                  const Expanded(
+                  Expanded(
                     child: Text(
-                      'Every scan is recorded in your access log, and you are notified when someone opens your profile.',
+                      'emergency.scan_log_note'.tr(),
                       style: TextStyle(
                         color: AppColors.lightGrey,
                         fontSize: 11,

@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/StepProgressBar.dart';
@@ -15,15 +16,15 @@ class ReviewPassport extends StatelessWidget {
           padding: const EdgeInsets.all(5),
           child: Column(
             children: [
-              const StepProgressBar(currentStep: 3, title: 'Review'),
+              StepProgressBar(currentStep: 3, title: 'passport.step.review'.tr()),
               Expanded(
                 child: SingleChildScrollView(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const SizedBox(height: 12),
-                      const Text(
-                        'Check your passport',
+                      Text(
+                        'passport.review_title'.tr(),
                         style: TextStyle(
                           fontSize: 22,
                           fontWeight: FontWeight.bold,
@@ -36,23 +37,23 @@ class ReviewPassport extends StatelessWidget {
                           color: AppColors.white,
                           borderRadius: BorderRadius.circular(12),
                         ),
-                        child: const Column(
+                        child: Column(
                           children: [
-                            _ReviewRow(label: 'Blood group', value: 'A+'),
+                            _ReviewRow(label: 'passport.review.blood_group'.tr(), value: 'A+'),
                             _ReviewRow(
-                              label: 'Allergies',
+                              label: 'passport.review.allergies'.tr(),
                               value: 'Penicillin, Peanuts',
                             ),
                             _ReviewRow(
-                              label: 'Chronic illnesses',
+                              label: 'passport.review.chronic'.tr(),
                               value: 'Asthma',
                             ),
                             _ReviewRow(
-                              label: 'Prescriptions',
+                              label: 'passport.review.prescriptions'.tr(),
                               value: 'Salbutamol inhaler',
                             ),
                             _ReviewRow(
-                              label: 'Emergency contacts',
+                              label: 'passport.review.emergency_contacts'.tr(),
                               value: 'Omar Hassan, Mona Ali',
                               isLast: true,
                             ),
@@ -76,9 +77,7 @@ class ReviewPassport extends StatelessWidget {
                             const SizedBox(width: 10),
                             Expanded(
                               child: Text(
-                                'Stored encrypted. Your QR code holds no medical data. '
-                                'A responder sees only the part their role allows, '
-                                'for a short session.',
+                                'passport.encryption_note'.tr(),
                                 style: TextStyle(color: Colors.green.shade800),
                               ),
                             ),
@@ -91,7 +90,7 @@ class ReviewPassport extends StatelessWidget {
               ),
               const SizedBox(height: 12),
               PrimaryButton(
-                text: 'Finish and get my QR',
+                text: 'passport.finish_qr'.tr(),
                 onPressed: () {
                   Navigator.pushReplacement(
                     context,
@@ -101,7 +100,7 @@ class ReviewPassport extends StatelessWidget {
               ),
               TextButton(
                 onPressed: () => Navigator.pop(context),
-                child: const Text('Back'),
+                child: Text('common.back'.tr()),
               ),
             ],
           ),

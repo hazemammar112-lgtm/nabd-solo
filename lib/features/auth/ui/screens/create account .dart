@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/AccountLinkText.dart';
@@ -47,14 +48,14 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
           ),
         ),
         leadingWidth: 52,
-        title: const Padding(
+        title: Padding(
           padding: EdgeInsets.only(left: 8),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisSize: MainAxisSize.min,
             children: [
               Text(
-                'Create account',
+                'auth.create_account'.tr(),
                 style: TextStyle(
                   color: AppColors.navy,
                   fontSize: 18,
@@ -62,7 +63,7 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                 ),
               ),
               Text(
-                'Step 1 · Your details',
+                'auth.step_your_details'.tr(),
                 style: TextStyle(color: AppColors.textGrey, fontSize: 11),
               ),
             ],
@@ -81,36 +82,36 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                     children: [
                       const SizedBox(height: 8),
                       RoleInfoCard(
-                        label: 'Creating account as',
-                        role: 'General user',
+                        label: 'auth.creating_account_as'.tr(),
+                        role: 'role.general_user'.tr(),
                         onChange: () => Navigator.of(context).pop(),
                       ),
                       const SizedBox(height: 18),
-                      const AppTextField(
-                        label: 'Full name',
+                      AppTextField(
+                        label: 'auth.full_name'.tr(),
                         hint: 'Sara Hassan',
                       ),
                       const SizedBox(height: 14),
-                      const AppTextField(
-                        label: 'Email',
+                      AppTextField(
+                        label: 'common.email'.tr(),
                         hint: 'sara.hassan@example.com',
                         keyboardType: TextInputType.emailAddress,
                       ),
                       const SizedBox(height: 14),
-                      const AppTextField(
-                        label: 'Mobile number',
+                      AppTextField(
+                        label: 'auth.mobile_number'.tr(),
                         hint: '+20 10 0000 0000',
                         keyboardType: TextInputType.phone,
                       ),
                       const SizedBox(height: 14),
-                      const AppTextField(
-                        label: 'Password',
+                      AppTextField(
+                        label: 'common.password'.tr(),
                         hint: '••••••••••',
                         obscureText: true,
                       ),
                       const SizedBox(height: 6),
-                      const Text(
-                        'At least 8 characters, with a number.',
+                      Text(
+                        'auth.password_hint'.tr(),
                         style: TextStyle(
                           color: AppColors.textGrey,
                           fontSize: 11,
@@ -139,9 +140,9 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                             ),
                           ),
                           const SizedBox(width: 10),
-                          const Expanded(
+                          Expanded(
                             child: Text(
-                              'I agree to the terms and understand how my health data is shared, by role and only for a short time.',
+                              'auth.terms_agreement'.tr(),
                               style: TextStyle(
                                 color: AppColors.textDark,
                                 fontSize: 12,
@@ -157,7 +158,7 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                 ),
               ),
               PrimaryButton(
-                text: 'Create account',
+                text: 'auth.create_account'.tr(),
                 onPressed: () {
                   Navigator.pushReplacement(
                     context,
@@ -169,8 +170,8 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
               ),
               const SizedBox(height: 12),
               AccountLinkText(
-                questionText: 'Already have an account?',
-                linkText: 'Sign in',
+                questionText: 'welcome.already_have_account'.tr(),
+                linkText: 'common.sign_in'.tr(),
                 onLinkTap: () {
                   Navigator.pushReplacement(
                     context,

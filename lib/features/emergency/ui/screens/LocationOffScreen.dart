@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/DarkAppBar.dart';
@@ -12,7 +13,7 @@ class LocationOffScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppColors.background,
       appBar: DarkAppBar(
-        title: 'Emergency SOS',
+        title: 'emergency.sos_title'.tr(),
         backgroundColor: AppColors.background,
         foregroundColor: AppColors.navy,
       ),
@@ -39,7 +40,7 @@ class LocationOffScreen extends StatelessWidget {
                         ),
                         SizedBox(height: 20),
                         Text(
-                          'Turn on location for SOS',
+                          'location.turn_on_location'.tr(),
                           style: TextStyle(
                             color: AppColors.navy,
                             fontSize: 18,
@@ -48,7 +49,7 @@ class LocationOffScreen extends StatelessWidget {
                         ),
                         SizedBox(height: 8),
                         Text(
-                          'Responders need your live location to find you. Without it, SOS cannot be sent.',
+                          'location.description'.tr(),
                           textAlign: TextAlign.center,
                           style: TextStyle(
                             color: AppColors.textGrey,
@@ -62,12 +63,12 @@ class LocationOffScreen extends StatelessWidget {
                 ),
               ),
 
-              PrimaryButton(text: 'Turn on location', onPressed: () {}),
+              PrimaryButton(text: 'location.turn_on_location_btn'.tr(), onPressed: () {}),
 
               SizedBox(height: 20),
 
               PrimaryButton(
-                text: 'Call local emergency number',
+                text: 'location.call_emergency_number'.tr(),
                 color: AppColors.white,
                 textColor: AppColors.black,
                 onPressed: () {},
@@ -76,7 +77,7 @@ class LocationOffScreen extends StatelessWidget {
               SizedBox(height: 10),
 
               Text(
-                "Nabd+ does not contact official emergency services.",
+                "emergency.no_official_services".tr(),
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: AppColors.textGrey,

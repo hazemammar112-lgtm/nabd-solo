@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 
@@ -48,8 +49,8 @@ class SectionCard extends StatelessWidget {
               ),
               GestureDetector(
                 onTap: onEdit,
-                child: const Text(
-                  'Edit',
+              child: Text(
+                'common.edit'.tr(),
                   style: TextStyle(
                     color: AppColors.redDark,
                     fontSize: 13,

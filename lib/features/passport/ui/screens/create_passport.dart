@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/features/passport/ui/widgets/AddChip.dart';
@@ -39,7 +40,7 @@ class _CreatePassportState extends State<CreatePassport> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const StepProgressBar(currentStep: 1, title: 'Medical basics'),
+            StepProgressBar(currentStep: 1, title: 'passport.step.medical_basics'.tr()),
             Expanded(
               child: SingleChildScrollView(
                 padding: const EdgeInsets.symmetric(horizontal: 20),
@@ -47,8 +48,8 @@ class _CreatePassportState extends State<CreatePassport> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const SizedBox(height: 16),
-                    const Text(
-                      'Create your health passport',
+                    Text(
+                      'passport.create_title'.tr(),
                       style: TextStyle(
                         color: AppColors.navy,
                         fontSize: 24,
@@ -56,8 +57,8 @@ class _CreatePassportState extends State<CreatePassport> {
                       ),
                     ),
                     const SizedBox(height: 20),
-                    const Text(
-                      'Blood group',
+                    Text(
+                      'passport.blood_group_label'.tr(),
                       style: TextStyle(
                         color: AppColors.textDark,
                         fontSize: 13,
@@ -82,8 +83,8 @@ class _CreatePassportState extends State<CreatePassport> {
                     ),
 
                     const SizedBox(height: 18),
-                    const Text(
-                      'Allergies',
+                    Text(
+                      'passport.allergies_label'.tr(),
                       style: TextStyle(
                         color: AppColors.textDark,
                         fontSize: 13,
@@ -106,8 +107,8 @@ class _CreatePassportState extends State<CreatePassport> {
                     ),
 
                     const SizedBox(height: 18),
-                    const Text(
-                      'Chronic illnesses',
+                    Text(
+                      'passport.chronic_label'.tr(),
                       style: TextStyle(
                         color: AppColors.textDark,
                         fontSize: 13,
@@ -130,8 +131,8 @@ class _CreatePassportState extends State<CreatePassport> {
                     ),
 
                     const SizedBox(height: 18),
-                    const Text(
-                      'Active prescriptions',
+                    Text(
+                      'passport.prescriptions_label'.tr(),
                       style: TextStyle(
                         color: AppColors.textDark,
                         fontSize: 13,
@@ -161,7 +162,7 @@ class _CreatePassportState extends State<CreatePassport> {
                         color: AppColors.blueLightAlt,
                         borderRadius: BorderRadius.circular(12),
                       ),
-                      child: const Row(
+                      child: Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Icon(
@@ -172,7 +173,7 @@ class _CreatePassportState extends State<CreatePassport> {
                           SizedBox(width: 10),
                           Expanded(
                             child: Text(
-                              'Your passport is stored encrypted. Only the parts your role allows are ever shown in an emergency.',
+                              'passport.encryption_note'.tr(),
                               style: TextStyle(
                                 color: AppColors.blueGrey,
                                 fontSize: 12,
@@ -191,7 +192,7 @@ class _CreatePassportState extends State<CreatePassport> {
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
               child: PrimaryButton(
-                text: 'Continue',
+                text: 'common.continue'.tr(),
                 onPressed: () {
                   Navigator.pushReplacement(
                     context,

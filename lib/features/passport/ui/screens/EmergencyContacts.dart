@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/features/passport/ui/widgets/ContactCard.dart';
@@ -17,7 +18,7 @@ class EmergencyContacts extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const StepProgressBar(currentStep: 2, title: 'Emergency contacts'),
+            StepProgressBar(currentStep: 2, title: 'passport.step.emergency_contacts'.tr()),
             Expanded(
               child: SingleChildScrollView(
                 padding: const EdgeInsets.symmetric(horizontal: 20),
@@ -25,8 +26,8 @@ class EmergencyContacts extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const SizedBox(height: 16),
-                    const Text(
-                      'Who should we tell?',
+                    Text(
+                      'emergency.who_should_we_tell'.tr(),
                       style: TextStyle(
                         color: AppColors.navy,
                         fontSize: 24,
@@ -34,8 +35,8 @@ class EmergencyContacts extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 8),
-                    const Text(
-                      'These people are shown to a responder only when it helps, and may be called during an emergency.',
+                    Text(
+                      'emergency.contacts_description'.tr(),
                       style: TextStyle(
                         color: AppColors.textGrey,
                         fontSize: 14,
@@ -57,13 +58,13 @@ class EmergencyContacts extends StatelessWidget {
 
                     const SizedBox(height: 12),
                     OutlineAddButton(
-                      text: '+ Add another contact',
+                      text: 'emergency.add_another_contact'.tr(),
                       onPressed: () {},
                     ),
                     SizedBox(height: 270),
 
                     PrimaryButton(
-                      text: "Continue",
+                      text: 'common.continue'.tr(),
                       onPressed: () {
                         Navigator.pushReplacement(
                           context,
@@ -74,7 +75,7 @@ class EmergencyContacts extends StatelessWidget {
                       },
                     ),
                     SizedBox(height: 10),
-                    Center(child: Text("Back to medical basics")),
+                    Center(child: Text('emergency.back_to_medical_basics'.tr())),
                   ],
                 ),
               ),

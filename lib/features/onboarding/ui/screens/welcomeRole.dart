@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/core/widgets/AccountLinkText.dart';
@@ -33,8 +34,8 @@ class _WelcomeroleState extends State<Welcomerole> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
-              'Who is using Nabd+?',
+            Text(
+              'welcome.title'.tr(),
               style: TextStyle(
                 color: AppColors.darkNavy,
                 fontSize: 26,
@@ -42,8 +43,8 @@ class _WelcomeroleState extends State<Welcomerole> {
               ),
             ),
             const SizedBox(height: 8),
-            const Text(
-              'Pick the option that fits you. It decides what you see after you sign in.',
+            Text(
+              'welcome.subtitle'.tr(),
               style: TextStyle(
                 color: AppColors.textDark,
                 fontSize: 14,
@@ -54,40 +55,39 @@ class _WelcomeroleState extends State<Welcomerole> {
             const SizedBox(height: 20),
             RoleCard(
               icon: Icons.shield_outlined,
-              title: 'General user',
-              description:
-                  'Patients, bystanders and fitness trainers. Health passport and SOS.',
+              title: 'role.general_user'.tr(),
+              description: 'welcome.role.general_user_desc'.tr(),
               isSelected: selectedIndex == 0,
               onTap: () => setState(() => selectedIndex = 0),
             ),
             const SizedBox(height: 10),
             RoleCard(
               icon: Icons.water_drop_outlined,
-              title: 'Volunteer donor',
-              description: 'Get alerts for blood requests that match you.',
+              title: 'welcome.role.volunteer_donor'.tr(),
+              description: 'welcome.role.volunteer_donor_desc'.tr(),
               isSelected: selectedIndex == 1,
               onTap: () => setState(() => selectedIndex = 1),
             ),
             const SizedBox(height: 10),
             RoleCard(
               icon: Icons.add_circle_outline,
-              title: 'Healthcare & emergency professional',
-              description: 'First responders and hospital staff.',
+              title: 'welcome.role.healthcare_professional'.tr(),
+              description: 'welcome.role.healthcare_professional_desc'.tr(),
               isSelected: selectedIndex == 2,
               onTap: () => setState(() => selectedIndex = 2),
             ),
             const SizedBox(height: 10),
             RoleCard(
               icon: Icons.bar_chart,
-              title: 'System operator',
-              description: 'Platform governance and analytics.',
+              title: 'welcome.role.system_operator'.tr(),
+              description: 'welcome.role.system_operator_desc'.tr(),
               isSelected: selectedIndex == 3,
               onTap: () => setState(() => selectedIndex = 3),
             ),
             SizedBox(height: 120),
 
             PrimaryButton(
-              text: 'Continue',
+              text: 'common.continue'.tr(),
               onPressed: () {
                 Navigator.of(context).push(
                   MaterialPageRoute(
@@ -98,9 +98,9 @@ class _WelcomeroleState extends State<Welcomerole> {
             ),
             Padding(
               padding: const EdgeInsets.only(top: 9),
-              child: AccountLinkText(
-                questionText: 'Already have an account?',
-                linkText: 'Sign in',
+              child:               AccountLinkText(
+                questionText: 'welcome.already_have_account'.tr(),
+                linkText: 'common.sign_in'.tr(),
                 onLinkTap: () {
                   Navigator.push(
                     context,
@@ -110,7 +110,7 @@ class _WelcomeroleState extends State<Welcomerole> {
                   );
                 },
                 noteText:
-                    'Hospital staff, trainers and operators sign in on the web portal.',
+                    'welcome.note_web_portal'.tr(),
               ),
             ),
           ],

@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd_plus/core/constants/app_colors.dart';
 import 'package:nabd_plus/features/passport/ui/widgets/Section_Card.dart';
@@ -28,11 +29,11 @@ class _HomeScreenState extends State<HomeScreen> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  const Column(
+                  Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Good evening',
+                        'home.greeting'.tr(),
                         style: TextStyle(
                           color: AppColors.textGrey,
                           fontSize: 12,
@@ -97,12 +98,12 @@ class _HomeScreenState extends State<HomeScreen> {
                         ),
                       ),
                       const SizedBox(width: 12),
-                      const Expanded(
+                      Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              'Show emergency QR',
+                              'home.show_emergency_qr'.tr(),
                               style: TextStyle(
                                 color: AppColors.white,
                                 fontSize: 15,
@@ -111,7 +112,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             ),
                             SizedBox(height: 2),
                             Text(
-                              'Opaque token. No medical data stored on it.',
+                              'home.qr_token_note'.tr(),
                               style: TextStyle(
                                 color: AppColors.lightGrey,
                                 fontSize: 12,
@@ -140,12 +141,12 @@ class _HomeScreenState extends State<HomeScreen> {
                           borderRadius: BorderRadius.circular(14),
                           border: Border.all(color: AppColors.border),
                         ),
-                        child: const Column(
+                        child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisSize: MainAxisSize.min,
                           children: [
                             Text(
-                              'BLOOD GROUP',
+                              'home.blood_group'.tr(),
                               style: TextStyle(
                                 color: AppColors.textGrey,
                                 fontSize: 10,
@@ -178,8 +179,8 @@ class _HomeScreenState extends State<HomeScreen> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                            const Text(
-                              'PROFILE',
+                            Text(
+                              'home.profile'.tr(),
                               style: TextStyle(
                                 color: AppColors.textGrey,
                                 fontSize: 10,
@@ -187,8 +188,8 @@ class _HomeScreenState extends State<HomeScreen> {
                               ),
                             ),
                             const SizedBox(height: 4),
-                            const Text(
-                              'Complete',
+                            Text(
+                              'home.profile_complete'.tr(),
                               style: TextStyle(
                                 color: AppColors.navy,
                                 fontSize: 15,
@@ -206,8 +207,8 @@ class _HomeScreenState extends State<HomeScreen> {
                               ),
                             ),
                             const SizedBox(height: 6),
-                            const Text(
-                              '86% filled in',
+                            Text(
+                              'home.percent_filled'.tr(),
                               style: TextStyle(
                                 color: AppColors.textGrey,
                                 fontSize: 11,
@@ -223,7 +224,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
               const SizedBox(height: 16),
               SectionCard(
-                title: 'Allergies',
+                title: 'passport.allergies_label'.tr(),
                 items: const ['Penicillin', 'Peanuts'],
                 chipColor: AppColors.pink,
                 chipTextColor: AppColors.redDarker,
@@ -231,7 +232,7 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
               const SizedBox(height: 10),
               SectionCard(
-                title: 'Chronic conditions',
+                title: 'passport.chronic_label'.tr(),
                 items: const ['Asthma'],
                 chipColor: AppColors.blueLight,
                 chipTextColor: AppColors.navy,
@@ -239,7 +240,7 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
               const SizedBox(height: 10),
               SectionCard(
-                title: 'Active prescriptions',
+                title: 'passport.prescriptions_label'.tr(),
                 items: const ['Salbutamol inhaler'],
                 chipColor: AppColors.blueLight,
                 chipTextColor: AppColors.navy,
@@ -247,7 +248,7 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
               const SizedBox(height: 10),
               SectionCard(
-                title: 'Emergency contacts',
+                title: 'passport.review.emergency_contacts'.tr(),
                 items: const ['Omar Hassan · Brother', 'Mona Ali · Mother'],
                 chipColor: AppColors.greenLight,
                 chipTextColor: AppColors.greenDark,
@@ -284,19 +285,19 @@ class _HomeScreenState extends State<HomeScreen> {
         unselectedItemColor: AppColors.textGrey,
         selectedFontSize: 12,
         unselectedFontSize: 12,
-        items: const [
+        items: [
           BottomNavigationBarItem(
             icon: Icon(Icons.shield_outlined),
-            label: 'Passport',
+            label: 'nav.passport'.tr(),
           ),
-          BottomNavigationBarItem(icon: Icon(Icons.qr_code_2), label: 'My QR'),
+          BottomNavigationBarItem(icon: Icon(Icons.qr_code_2), label: 'nav.my_qr'.tr()),
           BottomNavigationBarItem(
             icon: Icon(Icons.warning_amber_rounded),
-            label: 'SOS',
+            label: 'nav.sos'.tr(),
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.water_drop_outlined),
-            label: 'Donate',
+            label: 'nav.donate'.tr(),
           ),
         ],
       ),
